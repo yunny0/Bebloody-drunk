@@ -21,7 +21,6 @@
   <img src="https://img.shields.io/badge/Claude_Code-black?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code">
   <img src="https://img.shields.io/badge/OpenAI_Codex_CLI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI Codex CLI">
   <img src="https://img.shields.io/badge/Cursor-000?style=flat-square&logo=cursor&logoColor=white" alt="Cursor">
-  <img src="https://img.shields.io/badge/Kiro-232F3E?style=flat-square&logo=amazon&logoColor=white" alt="Kiro">
   <img src="https://img.shields.io/badge/BAC-0.07%25-FF6B35?style=flat-square" alt="BAC 0.07%">
   <img src="https://img.shields.io/badge/Alcohol-0%25-22C55E?style=flat-square" alt="Zero Alcohol">
   <img src="https://img.shields.io/badge/Creativity-+30%25-8B5CF6?style=flat-square" alt="Creativity">
@@ -228,15 +227,6 @@ curl -o .cursor/rules/tipsy.mdc \
   https://raw.githubusercontent.com/your-repo/tipsy/main/cursor/rules/tipsy.mdc
 ```
 
-### Kiro
-
-```bash
-mkdir -p .kiro/steering
-curl -o .kiro/steering/tipsy.md \
-  https://raw.githubusercontent.com/your-repo/tipsy/main/kiro/steering/tipsy.md
-```
-
----
 
 ## ⚠️ 免責事項
 
